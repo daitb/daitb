@@ -31,11 +31,12 @@
 ---
 
 ### 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=daitbE&show_icons=true&theme=radical)
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=daitb&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daitb&layout=compact&theme=radical)
 
 ---
 
 ### 📫 How to reach me
+- **Facebook:** [facebook.com/in/your-profile](https://www.facebook.com/daitb2004)
 - **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- **Email:** your.email@example.com
+- **Email:** daitb204@gmail.com
